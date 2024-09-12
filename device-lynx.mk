@@ -211,15 +211,8 @@ PRODUCT_VENDOR_PROPERTIES += \
 	vendor.zram.size=3g
 
 # Increment the SVN for any official public releases
-ifdef RELEASE_SVN_LYNX
-TARGET_SVN ?= $(RELEASE_SVN_LYNX)
-else
-# Set this for older releases that don't use build flag
-TARGET_SVN ?= 45
-endif
-
 PRODUCT_VENDOR_PROPERTIES += \
-    ro.vendor.build.svn=$(TARGET_SVN)
+    ro.vendor.build.svn=43
 
 # Set support hide display cutout feature
 PRODUCT_PRODUCT_PROPERTIES += \
